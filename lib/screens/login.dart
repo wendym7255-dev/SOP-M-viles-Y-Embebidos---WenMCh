@@ -26,7 +26,7 @@ class Login extends StatelessWidget {
                   Navigator.push(context, MaterialPageRoute(builder: (_) => Inicio()));
                 } else {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text("Usuario o contraseña incorrectos")),
+                    SnackBar(content: Text("Usuario o contraseña incorrectos.....")),
                   );
                 }
               },
